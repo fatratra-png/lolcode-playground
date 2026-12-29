@@ -1,5 +1,0 @@
-HAI 1.2
-  VISIBLE "OH HAI"
-KTHXBYE
-
-
